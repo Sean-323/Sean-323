@@ -21,10 +21,10 @@
 <!-- WOOJUTECH:START -->
 ### (주) 우주텍 · 전산팀　`2026.07 ~ 현재`
 
-- **사내 업무 플랫폼** — PHP·MySQL 기반 인트라넷에 회의록 AI·벡터 캔버스·Collab 업무 보드와 HWP·HWPX·PDF 편집·공유·OCR, `.fig` 직접 가져오기·공용 글꼴 검증·Auto Layout·Variants·프로토타입·SVG·디자인 토큰 편집과 100MB 분할 첨부 저장을 통합했습니다.
-- OpenAI Responses API·File Search·MCP 기반 의미검색에 권한·원문 재검증과 자동 색인 복구를 구현했습니다. 회의록 1,222개를 보존해 이관하고, 실제 `.fig`의 377개 레이어·이미지 13개를 서버 저장·재열기까지 검증해 차단 항목 87건을 해소했습니다.
-- **산책회 모바일 웹** — 산책·일지·회원 흐름과 NICE SMS·Cafe24 OAuth를 개선하고, 공식몰 SSO 마일리지 지급을 관리자 설정과 연동했습니다.
-- 회원별 1회 지급·동시 요청 중복 방지와 원장·알림 일관성을 MariaDB·HTTP로 검증하고, Android/iOS 216개 화면과 운영 DB를 분리한 고정 Docker 환경 40개 검사를 통과했습니다.
+- **사내 업무 플랫폼** — PHP·MySQL 인트라넷에 회의록 AI·벡터 캔버스·Collab 업무 보드와 HWP·HWPX·PDF 편집·공유·OCR, `.fig` 가져오기·Auto Layout·Variants·프로토타입·SVG·디자인 토큰 편집을 통합했습니다.
+- OpenAI Responses API·File Search·MCP 의미검색의 권한·원문 재검증과 색인 복구를 구현했습니다. 회의록 1,222개를 보존해 이관하고, 실제 `.fig`의 377개 레이어·이미지 13개와 목록·이미지 보정·회전·크롭·Tile 왕복을 Figma에서 검증했습니다.
+- **산책회 앱·관리자** — 산책·일지·회원 흐름과 NICE SMS·Cafe24 OAuth, 공식몰 SSO 마일리지 지급을 개선하고 쿠폰·회원·케이스·발급·알림톡 관리자 81개 경로를 공통 UI로 정비했습니다.
+- 회원별 1회 지급·동시 요청 중복 방지와 원장·알림 일관성을 MariaDB·HTTP로 검증하고, 앱 216개 화면·관리자 반응형 243개 조건·운영 DB 분리 Docker 40개 검사를 확인했습니다.
 <!-- WOOJUTECH:END -->
 
 <details>
